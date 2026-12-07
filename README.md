@@ -1,4 +1,10 @@
-# R Code Repository for "Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials"
+# Liu et al. (2026) JASA ACS Paper (Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials) Online Supplemental Material
+
+## Web Appendices
+
+The Web Appendices A--E of this paper, containing reports for additional data analyses, technical proofs and simulation results, are all included in the "JASA_Liu2026_AMP_Supplement.pdf" file. 
+
+## R Code Repository for "Targeted Data Fusion for Region-Specific Survival Effects in the AMP HIV Prevention Trials"
 
 ### R package requirements
 
