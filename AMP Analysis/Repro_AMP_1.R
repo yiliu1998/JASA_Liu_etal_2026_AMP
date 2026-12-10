@@ -22,7 +22,7 @@ library(EValue)
 library(smim) # downloaded from https://github.com/elong0527/smim
 
 ### Read the AMP trials dataset and construct the analysis variables.
-dat <- read.csv("amp_survival.csv")
+dat <- read.csv("amp_surv_Liu_etal_2026.csv")
 Delta <- dat$hiv1event
 Y <- dat$hiv1survday
 A <- as.numeric(dat$rx_pool == "T1+T2")
